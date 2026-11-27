@@ -1,0 +1,23 @@
+================================================================================
+INFORMACIÓN DE LA PISTA: Carol of the Bells (Chiptune 8-Bit Edition)
+================================================================================
+
+Título de la Obra: Carol of the Bells (Shchedryk)
+Archivo: carol_of_the_bells_chiptune.wav
+Compositor original: Mykola Leontovych (1877–1921) - 1914
+Estatus de la composición: Dominio Público Mundial (Public Domain)
+
+Arreglo, Síntesis y Producción:
+- Estilo: Chiptune / 8-bit retro (simulación de chip de sonido clásico de 4 canales:
+  Lead Pulse 25% con caída de campana de cristal, Armonía Pulse 12.5%,
+  Bajo Triangle wave cálido y Cascabeleo navideño con ruido blanco).
+- Métrica y tempo: Compás de 3/4, 148 BPM, ciclo simétrico de 32 compases.
+- Duración: 38.92 segundos (seamless loop / bucle sin fin perfecto).
+- Formato: WAV PCM 16-bit, 44100 Hz, canal mono.
+- Generación: Código nativo de síntesis DSP procedimental para el proyecto TwoCats.
+
+Licencia de la grabación y arreglo:
+- Creative Commons CC0 1.0 Universal (Public Domain Dedication).
+- Libre de regalías (Royalty-Free) para uso comercial y no comercial.
+- Sin restricciones de derechos fonográficos de terceros.
+================================================================================

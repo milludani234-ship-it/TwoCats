@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://nl72ifqaux1i"]
+
+[ext_resource type="Script" uid="uid://ccheckpoint01" path="res://script/checkpoint.gd" id="1_check"]
+[ext_resource type="Texture2D" uid="uid://gnrwduricipl" path="res://recursos/Characters/Egg_And_Nest.png" id="2_nest"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_check"]
+size = Vector2(28, 20)
+
+[node name="Checkpoint" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_check")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -8)
+texture = ExtResource("2_nest")
+hframes = 4
+frame = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_check")
+
+[node name="StatusLabel" type="Label" parent="."]
+offset_left = -50.0
+offset_top = -30.0
+offset_right = 50.0
+offset_bottom = -16.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 9
+text = "🚩 Checkpoint"
+horizontal_alignment = 1
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

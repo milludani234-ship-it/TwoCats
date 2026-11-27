@@ -1,0 +1,1042 @@
+[gd_scene format=3 uid="uid://bchudscene01"]
+
+[ext_resource type="Script" uid="uid://t77rr4ekxwdq" path="res://script/hud.gd" id="1_hud"]
+[ext_resource type="Texture2D" uid="uid://drnlhjetpshyb" path="res://recursos/Objects/Simple Milk and grass item.png" id="2_milk"]
+[ext_resource type="Texture2D" uid="uid://dh1e0lrlxdyg1" path="res://recursos/Characters/Basic Charakter Spritesheet.png" id="3_cats"]
+[ext_resource type="Texture2D" uid="uid://doolptbptiw58" path="res://recursos/Objects/relog.png" id="4_clock"]
+[ext_resource type="Texture2D" uid="uid://ds7b0uc7vgnuo" path="res://recursos/Objects/navidadstar.png" id="5_star"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p1"]
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+bg_color = Color(0.96, 0.98, 0.95, 0.95)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.28, 0.54, 0.36, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 4
+shadow_color = Color(0.18, 0.35, 0.22, 0.16)
+shadow_size = 4
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_timer"]
+content_margin_left = 16.0
+content_margin_top = 6.0
+content_margin_right = 16.0
+content_margin_bottom = 6.0
+bg_color = Color(0.98, 0.97, 0.93, 0.95)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.38, 0.62, 0.44, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 4
+shadow_color = Color(0.18, 0.35, 0.22, 0.16)
+shadow_size = 4
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_audio_btn"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+bg_color = Color(0.98, 0.97, 0.93, 0.95)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.38, 0.62, 0.44, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 4
+shadow_color = Color(0.18, 0.35, 0.22, 0.16)
+shadow_size = 4
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_music_btn_pressed"]
+content_margin_left = 14.0
+content_margin_top = 7.0
+content_margin_right = 14.0
+content_margin_bottom = 5.0
+bg_color = Color(0.92, 0.9, 0.85, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.24, 0.46, 0.3, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 4
+shadow_color = Color(0.18, 0.35, 0.22, 0.12)
+shadow_size = 2
+shadow_offset = Vector2(0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_music_btn_hover"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
+bg_color = Color(1, 0.99, 0.96, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.28, 0.54, 0.36, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 4
+shadow_color = Color(0.18, 0.35, 0.22, 0.22)
+shadow_size = 5
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_music_btn_focus"]
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.38, 0.62, 0.44, 0.8)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p2"]
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+bg_color = Color(0.99, 0.97, 0.93, 0.95)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.68, 0.48, 0.32, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 4
+shadow_color = Color(0.25, 0.22, 0.18, 0.16)
+shadow_size = 4
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+content_margin_left = 28.0
+content_margin_top = 22.0
+content_margin_right = 28.0
+content_margin_bottom = 22.0
+bg_color = Color(0.98, 0.97, 0.92, 0.98)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.28, 0.54, 0.36, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+corner_detail = 4
+shadow_color = Color(0.15, 0.3, 0.2, 0.22)
+shadow_size = 8
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_separator"]
+color = Color(0.55, 0.76, 0.62, 0.75)
+thickness = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_normal"]
+content_margin_left = 18.0
+content_margin_top = 9.0
+content_margin_right = 18.0
+content_margin_bottom = 9.0
+bg_color = Color(0.32, 0.72, 0.53, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 4
+border_color = Color(0.85, 0.95, 0.86, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 3
+shadow_color = Color(0.15, 0.35, 0.24, 0.2)
+shadow_size = 2
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_pressed"]
+content_margin_left = 18.0
+content_margin_top = 11.0
+content_margin_right = 18.0
+content_margin_bottom = 7.0
+bg_color = Color(0.25, 0.57, 0.42, 1)
+border_width_left = 2
+border_width_top = 4
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.18, 0.42, 0.31, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_hover"]
+content_margin_left = 18.0
+content_margin_top = 9.0
+content_margin_right = 18.0
+content_margin_bottom = 9.0
+bg_color = Color(0.45, 0.78, 0.62, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+corner_detail = 3
+shadow_color = Color(0.15, 0.35, 0.24, 0.25)
+shadow_size = 3
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_focus"]
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.85, 0.35, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_milk_icon"]
+atlas = ExtResource("2_milk")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cat_idle_1"]
+atlas = ExtResource("3_cats")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cat_idle_2"]
+atlas = ExtResource("3_cats")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_champion_cat"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cat_idle_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cat_idle_2")
+}],
+"loop": true,
+"name": &"reposo",
+"speed": 3.0
+}]
+
+[sub_resource type="SystemFont" id="SystemFont_winner_rounded"]
+font_names = PackedStringArray("Arial Rounded MT Bold", "Nunito", "Quicksand", "Trebuchet MS", "Segoe UI")
+font_weight = 800
+oversampling = 2.0
+
+[sub_resource type="SystemFont" id="SystemFont_modern_ui"]
+font_names = PackedStringArray("Arial Rounded MT Bold", "Trebuchet MS", "Segoe UI")
+font_weight = 700
+oversampling = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_champion_badge"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.91, 0.97, 0.91, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.86, 0.68, 0.2, 1)
+corner_radius_top_left = 48
+corner_radius_top_right = 48
+corner_radius_bottom_right = 48
+corner_radius_bottom_left = 48
+shadow_color = Color(0.18, 0.38, 0.24, 0.16)
+shadow_size = 6
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_stat_card"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(0.93, 0.98, 0.93, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.55, 0.78, 0.62, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="Shader" id="Shader_winner_gradient"]
+code = "shader_type canvas_item;
+
+uniform vec4 top_color : source_color = vec4(1.0, 0.96, 0.68, 1.0);
+uniform vec4 bottom_color : source_color = vec4(0.88, 0.62, 0.12, 1.0);
+uniform float label_height = 44.0;
+
+varying float v_local_y;
+
+void vertex() {
+	v_local_y = VERTEX.y;
+}
+
+void fragment() {
+	vec4 tex = texture(TEXTURE, UV);
+	float t = clamp(v_local_y / max(label_height, 1.0), 0.0, 1.0);
+	vec3 grad = mix(top_color.rgb, bottom_color.rgb, t);
+	float is_fill = smoothstep(0.70, 0.92, min(COLOR.r, min(COLOR.g, COLOR.b)));
+	vec3 final_rgb = mix(COLOR.rgb, grad, is_fill);
+	COLOR = vec4(final_rgb, tex.a * COLOR.a);
+}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_winner_gradient"]
+shader = SubResource("Shader_winner_gradient")
+shader_parameter/top_color = Color(1, 0.96, 0.68, 1)
+shader_parameter/bottom_color = Color(0.88, 0.62, 0.12, 1)
+shader_parameter/label_height = 44.0
+
+[node name="HUD" type="CanvasLayer" unique_id=1307015541]
+process_mode = 3
+script = ExtResource("1_hud")
+
+[node name="HUD" type="Control" parent="." unique_id=1926493067]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="HUD" unique_id=1833120977]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 90.0
+grow_horizontal = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HUD/MarginContainer" unique_id=1301328912]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="P1Panel" type="PanelContainer" parent="HUD/MarginContainer/HBoxContainer" unique_id=1553808514]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_p1")
+
+[node name="VBox" type="VBoxContainer" parent="HUD/MarginContainer/HBoxContainer/P1Panel" unique_id=1246096820]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Title" type="Label" parent="HUD/MarginContainer/HBoxContainer/P1Panel/VBox" unique_id=1136466697]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.42, 0.26, 1)
+theme_override_colors/font_outline_color = Color(0.85, 0.95, 0.88, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 14
+text = "🌼GATO 1 "
+
+[node name="LivesLabel" type="Label" parent="HUD/MarginContainer/HBoxContainer/P1Panel/VBox" unique_id=1840472479]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.25, 0.28, 0.25, 1)
+theme_override_font_sizes/font_size = 13
+text = "Vidas: 💖 💖 💖"
+
+[node name="MilkLabel" type="Label" parent="HUD/MarginContainer/HBoxContainer/P1Panel/VBox" unique_id=1885645120]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.18, 0.38, 0.45, 1)
+theme_override_font_sizes/font_size = 13
+text = "🥛 Leche: 0"
+
+[node name="SpacerLeft" type="Control" parent="HUD/MarginContainer/HBoxContainer" unique_id=905714138]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TimerPanel" type="PanelContainer" parent="HUD/MarginContainer/HBoxContainer" unique_id=1406177952]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_timer")
+
+[node name="TimerLabel" type="Label" parent="HUD/MarginContainer/HBoxContainer/TimerPanel" unique_id=415913789]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.16, 0.42, 0.24, 1)
+theme_override_colors/font_outline_color = Color(0.88, 0.96, 0.9, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 16
+text = " 00:00 "
+horizontal_alignment = 1
+
+[node name="AudioButton" type="Button" parent="HUD/MarginContainer/HBoxContainer" unique_id=1129782292]
+layout_mode = 2
+size_flags_horizontal = 4
+focus_mode = 0
+theme_override_colors/font_color = Color(0.16, 0.42, 0.24, 1)
+theme_override_colors/font_pressed_color = Color(0.12, 0.3, 0.16, 1)
+theme_override_colors/font_hover_color = Color(0.1, 0.35, 0.18, 1)
+theme_override_colors/font_outline_color = Color(0.88, 0.96, 0.9, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_audio_btn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_music_btn_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_music_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_music_btn_focus")
+text = "♫ MÚSICA"
+
+[node name="SpacerRight" type="Control" parent="HUD/MarginContainer/HBoxContainer" unique_id=389942332]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="P2Panel" type="PanelContainer" parent="HUD/MarginContainer/HBoxContainer" unique_id=1309569093]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_styles/panel = SubResource("StyleBoxFlat_p2")
+
+[node name="VBox" type="VBoxContainer" parent="HUD/MarginContainer/HBoxContainer/P2Panel" unique_id=2013517844]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Title" type="Label" parent="HUD/MarginContainer/HBoxContainer/P2Panel/VBox" unique_id=37045480]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.34, 0.12, 1)
+theme_override_colors/font_outline_color = Color(0.98, 0.92, 0.82, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 14
+text = "🌸GATO 2 "
+
+[node name="LivesLabel" type="Label" parent="HUD/MarginContainer/HBoxContainer/P2Panel/VBox" unique_id=540220977]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.25, 0.28, 0.25, 1)
+theme_override_font_sizes/font_size = 13
+text = "Vidas: 💖 💖 💖"
+
+[node name="MilkLabel" type="Label" parent="HUD/MarginContainer/HBoxContainer/P2Panel/VBox" unique_id=1718969509]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.18, 0.38, 0.45, 1)
+theme_override_font_sizes/font_size = 13
+text = "🥛 Leche: 0"
+
+[node name="GameOverPanel" type="Control" parent="." unique_id=1329181885]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Backdrop" type="ColorRect" parent="GameOverPanel" unique_id=1603764997]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.82, 0.92, 0.85, 0.72)
+
+[node name="CenterContainer" type="CenterContainer" parent="GameOverPanel" unique_id=2012890804]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="GameOverPanel/CenterContainer" unique_id=482367044]
+custom_minimum_size = Vector2(380, 250)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="VBox" type="VBoxContainer" parent="GameOverPanel/CenterContainer/Card" unique_id=440163179]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Title" type="Label" parent="GameOverPanel/CenterContainer/Card/VBox" unique_id=1558066024]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.28, 0.26, 1)
+theme_override_colors/font_outline_color = Color(1, 0.92, 0.9, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 22
+text = "🌼 ¡HORA DE DESCANSAR! 🌼"
+horizontal_alignment = 1
+
+[node name="ReasonLabel" type="Label" parent="GameOverPanel/CenterContainer/Card/VBox" unique_id=250346839]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.36, 0.42, 0.36, 1)
+theme_override_font_sizes/font_size = 14
+text = "¡Un gatito se ha quedado sin energías!"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="GameOverPanel/CenterContainer/Card/VBox" unique_id=1360820204]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_separator")
+
+[node name="SummaryTitle" type="Label" parent="GameOverPanel/CenterContainer/Card/VBox" unique_id=1496003717]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.22, 0.5, 0.32, 1)
+theme_override_font_sizes/font_size = 14
+text = "🌿 🥛 Leche recolectada: 🌿"
+horizontal_alignment = 1
+
+[node name="SummaryP1" type="Label" parent="GameOverPanel/CenterContainer/Card/VBox" unique_id=806259316]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.16, 0.45, 0.3, 1)
+theme_override_font_sizes/font_size = 13
+text = "🐾 Gato 1: 0 botellitas"
+horizontal_alignment = 1
+
+[node name="SummaryP2" type="Label" parent="GameOverPanel/CenterContainer/Card/VBox" unique_id=1182392327]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.34, 0.12, 1)
+theme_override_font_sizes/font_size = 13
+text = "🐾 Gato 2: 0 botellitas"
+horizontal_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="GameOverPanel/CenterContainer/Card/VBox" unique_id=398313046]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_separator")
+
+[node name="RetryButton" type="Button" parent="GameOverPanel/CenterContainer/Card/VBox" unique_id=467946586]
+custom_minimum_size = Vector2(250, 42)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.9, 0.98, 0.92, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.18, 0.42, 0.28, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_focus")
+text = "🔄 REINTENTAR (Espacio / R)"
+
+[node name="VictoryPanel" type="Control" parent="." unique_id=1999099422]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Backdrop" type="ColorRect" parent="VictoryPanel" unique_id=219767304]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.82, 0.92, 0.85, 0.72)
+
+[node name="CenterContainer" type="CenterContainer" parent="VictoryPanel" unique_id=827206183]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="VictoryPanel/CenterContainer" unique_id=126337578]
+custom_minimum_size = Vector2(460, 280)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="VBox" type="VBoxContainer" parent="VictoryPanel/CenterContainer/Card" unique_id=2036678560]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Title" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=941919744]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_colors/font_outline_color = Color(0.92, 0.97, 0.92, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = SubResource("SystemFont_modern_ui")
+theme_override_font_sizes/font_size = 28
+text = "NIVEL COMPLETADO"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=1729100259]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.5, 0.35, 1)
+theme_override_font_sizes/font_size = 15
+text = "Has completado los 5 niveles"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=885006752]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_separator")
+
+[node name="ChampionStage" type="CenterContainer" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=1894020001]
+visible = false
+layout_mode = 2
+
+[node name="ChampionBadge" type="PanelContainer" parent="VictoryPanel/CenterContainer/Card/VBox/ChampionStage" unique_id=1894020002]
+custom_minimum_size = Vector2(104, 92)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_champion_badge")
+
+[node name="CatCanvas" type="Control" parent="VictoryPanel/CenterContainer/Card/VBox/ChampionStage/ChampionBadge" unique_id=1894020003]
+custom_minimum_size = Vector2(84, 76)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ChampionCat1" type="AnimatedSprite2D" parent="VictoryPanel/CenterContainer/Card/VBox/ChampionStage/ChampionBadge/CatCanvas" unique_id=1894020004]
+texture_filter = 1
+position = Vector2(42, 38)
+scale = Vector2(2.8, 2.8)
+sprite_frames = SubResource("SpriteFrames_champion_cat")
+animation = &"reposo"
+autoplay = "reposo"
+
+[node name="ChampionCat2" type="AnimatedSprite2D" parent="VictoryPanel/CenterContainer/Card/VBox/ChampionStage/ChampionBadge/CatCanvas" unique_id=1894020005]
+visible = false
+modulate = Color(1, 0.72, 0.45, 1)
+texture_filter = 1
+position = Vector2(42, 38)
+scale = Vector2(2.8, 2.8)
+sprite_frames = SubResource("SpriteFrames_champion_cat")
+animation = &"reposo"
+autoplay = "reposo"
+
+[node name="ChampionHeroBox" type="VBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=1894020006]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ChampionCaption" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox/ChampionHeroBox" unique_id=1894020007]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.3, 0.52, 0.36, 1)
+theme_override_fonts/font = SubResource("SystemFont_modern_ui")
+theme_override_font_sizes/font_size = 12
+text = "GANADOR DE LA AVENTURA"
+horizontal_alignment = 1
+
+[node name="ChampionNameRow" type="HBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox/ChampionHeroBox" unique_id=1894020008]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="StarLeft" type="TextureRect" parent="VictoryPanel/CenterContainer/Card/VBox/ChampionHeroBox/ChampionNameRow" unique_id=1894020009]
+texture_filter = 1
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("5_star")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ChampionNameLabel" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox/ChampionHeroBox/ChampionNameRow" unique_id=1894020010]
+material = SubResource("ShaderMaterial_winner_gradient")
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.08, 0.22, 0.14, 0.35)
+theme_override_colors/font_outline_color = Color(0.11, 0.32, 0.19, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 6
+theme_override_constants/shadow_outline_size = 3
+theme_override_fonts/font = SubResource("SystemFont_winner_rounded")
+theme_override_font_sizes/font_size = 34
+text = "Gato 1"
+horizontal_alignment = 1
+
+[node name="StarRight" type="TextureRect" parent="VictoryPanel/CenterContainer/Card/VBox/ChampionHeroBox/ChampionNameRow" unique_id=1894020011]
+texture_filter = 1
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("5_star")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FinalStatsRow" type="HBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=1894020012]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="TimeCard" type="PanelContainer" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow" unique_id=1894020013]
+custom_minimum_size = Vector2(138, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_stat_card")
+
+[node name="VBox" type="VBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/TimeCard" unique_id=1894020014]
+layout_mode = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="TopRow" type="HBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/TimeCard/VBox" unique_id=1894020015]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="ClockIcon" type="TextureRect" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/TimeCard/VBox/TopRow" unique_id=1894020016]
+texture_filter = 1
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("4_clock")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Caption" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/TimeCard/VBox/TopRow" unique_id=1894020017]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.48, 0.34, 1)
+theme_override_fonts/font = SubResource("SystemFont_modern_ui")
+theme_override_font_sizes/font_size = 11
+text = "TIEMPO TOTAL"
+
+[node name="TimeStatValue" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/TimeCard/VBox" unique_id=1894020018]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_fonts/font = SubResource("SystemFont_modern_ui")
+theme_override_font_sizes/font_size = 19
+text = "00:00"
+horizontal_alignment = 1
+
+[node name="P1MilkCard" type="PanelContainer" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow" unique_id=1894020019]
+custom_minimum_size = Vector2(138, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_stat_card")
+
+[node name="VBox" type="VBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/P1MilkCard" unique_id=1894020020]
+layout_mode = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="TopRow" type="HBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/P1MilkCard/VBox" unique_id=1894020021]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="MilkIcon" type="TextureRect" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/P1MilkCard/VBox/TopRow" unique_id=1894020022]
+texture_filter = 1
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 2
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_milk_icon")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="P1StatCaption" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/P1MilkCard/VBox/TopRow" unique_id=1894020023]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.48, 0.34, 1)
+theme_override_fonts/font = SubResource("SystemFont_modern_ui")
+theme_override_font_sizes/font_size = 11
+text = "GATO 1"
+
+[node name="P1StatValue" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/P1MilkCard/VBox" unique_id=1894020024]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_fonts/font = SubResource("SystemFont_modern_ui")
+theme_override_font_sizes/font_size = 19
+text = "0 botellas"
+horizontal_alignment = 1
+
+[node name="P2MilkCard" type="PanelContainer" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow" unique_id=1894020025]
+custom_minimum_size = Vector2(138, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_stat_card")
+
+[node name="VBox" type="VBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/P2MilkCard" unique_id=1894020026]
+layout_mode = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="TopRow" type="HBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/P2MilkCard/VBox" unique_id=1894020027]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="MilkIcon" type="TextureRect" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/P2MilkCard/VBox/TopRow" unique_id=1894020028]
+texture_filter = 1
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 2
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_milk_icon")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="P2StatCaption" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/P2MilkCard/VBox/TopRow" unique_id=1894020029]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.48, 0.34, 1)
+theme_override_fonts/font = SubResource("SystemFont_modern_ui")
+theme_override_font_sizes/font_size = 11
+text = "GATO 2"
+
+[node name="P2StatValue" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox/FinalStatsRow/P2MilkCard/VBox" unique_id=1894020030]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_fonts/font = SubResource("SystemFont_modern_ui")
+theme_override_font_sizes/font_size = 19
+text = "0 botellas"
+horizontal_alignment = 1
+
+[node name="TimeLabel" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=1329047737]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_font_sizes/font_size = 19
+text = "Tiempo final: 00:00"
+horizontal_alignment = 1
+
+[node name="SummaryTitle" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=154245180]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_font_sizes/font_size = 14
+text = "Leche recolectada"
+horizontal_alignment = 1
+
+[node name="SummaryP1Row" type="HBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=1425446320]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="MilkIcon1" type="TextureRect" parent="VictoryPanel/CenterContainer/Card/VBox/SummaryP1Row" unique_id=1425446321]
+texture_filter = 1
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_milk_icon")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SummaryP1" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox/SummaryP1Row" unique_id=1425446323]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_font_sizes/font_size = 18
+text = "Gato 1: 0 botellas de leche"
+horizontal_alignment = 1
+
+[node name="SummaryP2Row" type="HBoxContainer" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=301691290]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="MilkIcon2" type="TextureRect" parent="VictoryPanel/CenterContainer/Card/VBox/SummaryP2Row" unique_id=301691291]
+texture_filter = 1
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+size_flags_vertical = 4
+texture = SubResource("AtlasTexture_milk_icon")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SummaryP2" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox/SummaryP2Row" unique_id=301691292]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_font_sizes/font_size = 18
+text = "Gato 2: 0 botellas de leche"
+horizontal_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=584806797]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_separator")
+
+[node name="WinnerTitle" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=414909075]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94, 0.72, 0.1, 1)
+theme_override_colors/font_outline_color = Color(0.32, 0.22, 0.04, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 22
+text = "GANADOR: Gato 1"
+horizontal_alignment = 1
+
+[node name="WinnerDetail" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=335123051]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_font_sizes/font_size = 13
+text = "¡Ha conseguido 3 botellas más!"
+horizontal_alignment = 1
+
+[node name="CumulativeStats" type="Label" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=1272386557]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_font_sizes/font_size = 12
+text = "Clasificacion"
+horizontal_alignment = 1
+
+[node name="HSeparator3" type="HSeparator" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=2069501582]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_separator")
+
+[node name="ButtonSpacer" type="Control" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=1894012345]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+
+[node name="PlayAgainButton" type="Button" parent="VictoryPanel/CenterContainer/Card/VBox" unique_id=1432338712]
+custom_minimum_size = Vector2(320, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.9, 0.98, 0.92, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.18, 0.42, 0.28, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_focus")
+text = "CONTINUAR AL NIVEL 2"
+
+[node name="AudioSettingsPanel" type="Control" parent="." unique_id=1148248690]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Backdrop" type="ColorRect" parent="AudioSettingsPanel" unique_id=1953366438]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.82, 0.92, 0.85, 0.72)
+
+[node name="CenterContainer" type="CenterContainer" parent="AudioSettingsPanel" unique_id=736892510]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="AudioSettingsPanel/CenterContainer" unique_id=889716237]
+custom_minimum_size = Vector2(380, 290)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="VBox" type="VBoxContainer" parent="AudioSettingsPanel/CenterContainer/Card" unique_id=771404532]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Title" type="Label" parent="AudioSettingsPanel/CenterContainer/Card/VBox" unique_id=1635147043]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.18, 0.54, 0.32, 1)
+theme_override_colors/font_outline_color = Color(0.88, 0.98, 0.9, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 20
+text = "🌿 🎵 AJUSTES DE AUDIO 🎵 🌿"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="AudioSettingsPanel/CenterContainer/Card/VBox" unique_id=1172650812]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_separator")
+
+[node name="MusicToggleBox" type="HBoxContainer" parent="AudioSettingsPanel/CenterContainer/Card/VBox" unique_id=703488341]
+layout_mode = 2
+alignment = 1
+
+[node name="MusicToggleBtn" type="Button" parent="AudioSettingsPanel/CenterContainer/Card/VBox/MusicToggleBox" unique_id=1663285643]
+custom_minimum_size = Vector2(240, 36)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_focus")
+text = "🎵 Música: ACTIVADA 🔊"
+
+[node name="MusicSliderBox" type="VBoxContainer" parent="AudioSettingsPanel/CenterContainer/Card/VBox" unique_id=1804826732]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="MusicVolLabel" type="Label" parent="AudioSettingsPanel/CenterContainer/Card/VBox/MusicSliderBox" unique_id=623729613]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2, 0.35, 0.25, 1)
+theme_override_font_sizes/font_size = 13
+text = "Volumen Música: 80%"
+horizontal_alignment = 1
+
+[node name="MusicSlider" type="HSlider" parent="AudioSettingsPanel/CenterContainer/Card/VBox/MusicSliderBox" unique_id=1680050195]
+custom_minimum_size = Vector2(260, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+max_value = 1.0
+step = 0.05
+value = 0.8
+
+[node name="SFXSliderBox" type="VBoxContainer" parent="AudioSettingsPanel/CenterContainer/Card/VBox" unique_id=135120727]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="SFXVolLabel" type="Label" parent="AudioSettingsPanel/CenterContainer/Card/VBox/SFXSliderBox" unique_id=1487964000]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2, 0.35, 0.25, 1)
+theme_override_font_sizes/font_size = 13
+text = "Volumen Efectos: 80%"
+horizontal_alignment = 1
+
+[node name="SFXSlider" type="HSlider" parent="AudioSettingsPanel/CenterContainer/Card/VBox/SFXSliderBox" unique_id=21875074]
+custom_minimum_size = Vector2(260, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+max_value = 1.0
+step = 0.05
+value = 0.8
+
+[node name="HSeparator2" type="HSeparator" parent="AudioSettingsPanel/CenterContainer/Card/VBox" unique_id=2131935741]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_separator")
+
+[node name="CloseAudioBtn" type="Button" parent="AudioSettingsPanel/CenterContainer/Card/VBox" unique_id=1951695297]
+custom_minimum_size = Vector2(240, 38)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_focus")
+text = "✅ CERRAR (Espacio / Esc)"

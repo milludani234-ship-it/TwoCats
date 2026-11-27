@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://clhcq2paivpp3"
+path="res://.godot/imported/Juhani Junkala [Chiptune Adventures] 3. Boss Fight.ogg-a8962163543f48d029cb0eefd648593a.oggvorbisstr"
+
+[deps]
+
+source_file="res://recursos/audio/musica/chiptune_adv/Juhani Junkala [Chiptune Adventures] 3. Boss Fight.ogg"
+dest_files=["res://.godot/imported/Juhani Junkala [Chiptune Adventures] 3. Boss Fight.ogg-a8962163543f48d029cb0eefd648593a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

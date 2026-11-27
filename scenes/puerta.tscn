@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://dhicqlehut3wu"]
+
+[ext_resource type="Script" path="res://script/puerta.gd" id="1_puerta"]
+[ext_resource type="Texture2D" uid="uid://cvoq0uodcuoxy" path="res://recursos/Objects/Free_Chicken_House.png" id="2_house"]
+[ext_resource type="Texture2D" uid="uid://bft1ottos1tdc" path="res://recursos/Tilesets/Doors.png" id="3_doors"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_door_closed"]
+atlas = ExtResource("3_doors")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_door_open"]
+atlas = ExtResource("3_doors")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_door"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_door_closed")
+}],
+"loop": false,
+"name": &"cerrada",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_door_open")
+}],
+"loop": false,
+"name": &"abierta",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_door"]
+size = Vector2(36, 32)
+
+[node name="Puerta" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_puerta")
+
+[node name="HouseSprite" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(0, -24)
+texture = ExtResource("2_house")
+
+[node name="AnimatedDoor" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_door")
+animation = &"cerrada"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -16)
+shape = SubResource("RectangleShape2D_door")
+
+[node name="StatusLabel" type="Label" parent="."]
+offset_left = -70.0
+offset_top = -62.0
+offset_right = 70.0
+offset_bottom = -44.0
+theme_override_colors/font_color = Color(1, 0.95, 0.6, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 11
+text = "META"
+horizontal_alignment = 1
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

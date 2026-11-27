@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dwllacrb2dcxd"]
+
+[ext_resource type="Texture2D" uid="uid://dno3tso0u7sdq" path="res://recursos/Tilesets/Hills.png" id="1_rkcww"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_gejnx"]
+radius = 7.0
+height = 18.0
+
+[node name="plataforma" type="AnimatableBody2D" unique_id=2144735196]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1921717110]
+texture = ExtResource("1_rkcww")
+region_enabled = true
+region_rect = Rect2(49, 48, 14, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1780428456]
+position = Vector2(0, 1)
+shape = SubResource("CapsuleShape2D_gejnx")
+one_way_collision = true

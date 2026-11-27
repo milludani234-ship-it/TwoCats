@@ -1,0 +1,606 @@
+[gd_scene format=3 uid="uid://cmssg7136mj5y"]
+
+[ext_resource type="Script" uid="uid://d0arasfporobp" path="res://script/menu_principal.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://bjr0ugjbjsg3n" path="res://recursos/Objects/FONDOOO.png" id="2_cielo"]
+[ext_resource type="Texture2D" uid="uid://b82r1j7beiivv" path="res://recursos/Objects/nubes_pixel.png" id="3_nubes"]
+[ext_resource type="Texture2D" uid="uid://dl1psjpu4mbop" path="res://recursos/Objects/Grasspasto.png" id="4_hucf5"]
+[ext_resource type="Texture2D" uid="uid://2muherhjr1o1" path="res://recursos/Objects/Basic Grass Biom things 1.png" id="5_forest"]
+[ext_resource type="Texture2D" uid="uid://dh1e0lrlxdyg1" path="res://recursos/Characters/Basic Charakter Spritesheet.png" id="6_cats"]
+[ext_resource type="Texture2D" uid="uid://cbj3rp268kj8e" path="res://recursos/Objects/Simple_Milk_and_grass_item.png" id="7_milk"]
+[ext_resource type="Texture2D" uid="uid://dggblio2kjmsr" path="res://recursos/Tilesets/Fences.png" id="8_fences"]
+[ext_resource type="Texture2D" uid="uid://8emxi4bnvqms" path="res://recursos/Objects/palo.png" id="8_qswqd"]
+[ext_resource type="Texture2D" uid="uid://b46y2lepqtilh" path="res://recursos/Objects/Basic Plants.png" id="9_plants"]
+[ext_resource type="Texture2D" uid="uid://cct5vqf58uo5n" path="res://recursos/Objects/Girasol.png" id="11_u72up"]
+[ext_resource type="Texture2D" uid="uid://bp0pibteyahet" path="res://recursos/Objects/florrosada.png" id="12_tpt6j"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_omvyu"]
+atlas = ExtResource("6_cats")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8o684"]
+atlas = ExtResource("6_cats")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cats"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_omvyu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8o684")
+}],
+"loop": 1,
+"name": &"reposo",
+"speed": 3.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_audio_btn"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.98, 0.97, 0.92, 0.92)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.28, 0.54, 0.36, 0.8)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_controls_card"]
+content_margin_left = 24.0
+content_margin_top = 10.0
+content_margin_right = 24.0
+content_margin_bottom = 10.0
+bg_color = Color(0.98, 0.97, 0.92, 0.95)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.28, 0.54, 0.36, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0.15, 0.3, 0.2, 0.22)
+shadow_size = 6
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_name_input"]
+content_margin_left = 10.0
+content_margin_top = 4.0
+content_margin_right = 10.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 0.99, 0.96, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.38, 0.62, 0.44, 0.9)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_name_input_focus"]
+content_margin_left = 10.0
+content_margin_top = 4.0
+content_margin_right = 10.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 0.98, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22, 0.54, 0.34, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_normal"]
+content_margin_left = 32.0
+content_margin_top = 12.0
+content_margin_right = 32.0
+content_margin_bottom = 14.0
+bg_color = Color(0.28, 0.68, 0.48, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 6
+border_color = Color(0.85, 0.96, 0.88, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0.12, 0.28, 0.18, 0.35)
+shadow_size = 6
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_pressed"]
+content_margin_left = 32.0
+content_margin_top = 15.0
+content_margin_right = 32.0
+content_margin_bottom = 11.0
+bg_color = Color(0.22, 0.55, 0.38, 1)
+border_width_left = 3
+border_width_top = 5
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.7, 0.88, 0.74, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_size = 2
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_hover"]
+content_margin_left = 32.0
+content_margin_top = 12.0
+content_margin_right = 32.0
+content_margin_bottom = 14.0
+bg_color = Color(0.38, 0.78, 0.58, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 6
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0.14, 0.32, 0.2, 0.45)
+shadow_size = 8
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_focus"]
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.92, 0.55, 0.9)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="MenuPrincipal" type="Control" unique_id=473614455]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="Control" parent="." unique_id=1238930432]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CieloBase" type="TextureRect" parent="Background" unique_id=355602583]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_cielo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="NubesRect" type="TextureRect" parent="Background" unique_id=169104269]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 30.0
+offset_bottom = 230.0
+grow_horizontal = 2
+mouse_filter = 2
+texture = ExtResource("3_nubes")
+stretch_mode = 1
+
+[node name="ForestScenery" type="Control" parent="Background" unique_id=726172141]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="GroundStrip" type="TextureRect" parent="Background/ForestScenery" unique_id=1654175899]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -140.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+texture = ExtResource("4_hucf5")
+stretch_mode = 1
+
+[node name="TreeLeft1" type="Sprite2D" parent="Background/ForestScenery" unique_id=563283412]
+texture_filter = 1
+position = Vector2(80, -180)
+scale = Vector2(5, 5)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 32)
+
+[node name="TreeLeft2" type="Sprite2D" parent="Background/ForestScenery" unique_id=305814374]
+texture_filter = 1
+position = Vector2(180, -160)
+scale = Vector2(4.2, 4.2)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 32)
+
+[node name="BushLeft" type="Sprite2D" parent="Background/ForestScenery" unique_id=205264878]
+texture_filter = 1
+position = Vector2(146.00002, -46)
+scale = Vector2(3.5, 3.5)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(128, 16, 16, 16)
+
+[node name="FenceLeft" type="Sprite2D" parent="Background/ForestScenery" unique_id=1215429169]
+texture_filter = 1
+position = Vector2(250, -75)
+scale = Vector2(3, 3)
+texture = ExtResource("8_fences")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 16)
+
+[node name="TreeRight1" type="Sprite2D" parent="Background/ForestScenery" unique_id=1606072697]
+texture_filter = 1
+position = Vector2(1070, -180)
+scale = Vector2(5, 5)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 32)
+
+[node name="TreeRight2" type="Sprite2D" parent="Background/ForestScenery" unique_id=1943442781]
+texture_filter = 1
+position = Vector2(970, -160)
+scale = Vector2(4.2, 4.2)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 32)
+
+[node name="BushRight" type="Sprite2D" parent="Background/ForestScenery" unique_id=749620568]
+texture_filter = 1
+position = Vector2(1020, -70)
+scale = Vector2(3.5, 3.5)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(128, 16, 16, 16)
+
+[node name="FlowerRight" type="Sprite2D" parent="Background/ForestScenery" unique_id=1485477324]
+texture_filter = 1
+position = Vector2(830, -65)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("9_plants")
+region_enabled = true
+region_rect = Rect2(32, 0, 16, 16)
+
+[node name="FlowerRight2" type="Sprite2D" parent="Background/ForestScenery" unique_id=951723459]
+texture_filter = 1
+position = Vector2(320, -68)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("9_plants")
+region_enabled = true
+region_rect = Rect2(32, 0, 16, 16)
+
+[node name="Palo" type="Sprite2D" parent="Background/ForestScenery" unique_id=33980213]
+position = Vector2(897.625, -73.999985)
+scale = Vector2(2.7734404, 2.8088253)
+texture = ExtResource("8_qswqd")
+
+[node name="CenterStage" type="Control" parent="." unique_id=769964283]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_top = -25.0
+offset_bottom = -25.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CatsContainer" type="Node2D" parent="CenterStage" unique_id=1766438138]
+
+[node name="Gato1" type="AnimatedSprite2D" parent="CenterStage/CatsContainer" unique_id=1782471073]
+texture_filter = 1
+position = Vector2(-56, 0)
+scale = Vector2(3.6, 3.6)
+sprite_frames = SubResource("SpriteFrames_cats")
+animation = &"reposo"
+autoplay = "reposo"
+
+[node name="Gato2" type="AnimatedSprite2D" parent="CenterStage/CatsContainer" unique_id=827762762]
+modulate = Color(1, 0.72, 0.45, 1)
+texture_filter = 1
+position = Vector2(56, 0)
+scale = Vector2(3.6, 3.6)
+sprite_frames = SubResource("SpriteFrames_cats")
+animation = &"reposo"
+autoplay = "reposo"
+
+[node name="MilkCenter" type="Sprite2D" parent="CenterStage/CatsContainer" unique_id=516524389]
+texture_filter = 1
+position = Vector2(0, 12)
+scale = Vector2(2.2, 2.2)
+texture = ExtResource("7_milk")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="UI" type="Control" parent="." unique_id=1179707952]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UI" unique_id=1527088760]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 22
+
+[node name="TopBar" type="HBoxContainer" parent="UI/MarginContainer" unique_id=1855051989]
+layout_mode = 2
+size_flags_vertical = 0
+mouse_filter = 2
+
+[node name="AudioButton" type="Button" parent="UI/MarginContainer/TopBar" unique_id=2060469467]
+layout_mode = 2
+size_flags_horizontal = 8
+focus_mode = 1
+theme_override_colors/font_color = Color(0.16, 0.42, 0.24, 1)
+theme_override_colors/font_pressed_color = Color(0.12, 0.3, 0.16, 1)
+theme_override_colors/font_hover_color = Color(0.1, 0.35, 0.18, 1)
+theme_override_colors/font_outline_color = Color(0.88, 0.96, 0.9, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_audio_btn")
+text = "🎵 Música: ON"
+
+[node name="MainVBox" type="VBoxContainer" parent="UI/MarginContainer" unique_id=877855235]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="TitleBox" type="VBoxContainer" parent="UI/MarginContainer/MainVBox" unique_id=1062755740]
+layout_mode = 2
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="TitleLabel" type="Label" parent="UI/MarginContainer/MainVBox/TitleBox" unique_id=753506368]
+texture_filter = 1
+layout_mode = 2
+theme_override_colors/font_color = Color(0.15, 0.44, 0.28, 1)
+theme_override_colors/font_shadow_color = Color(0.08, 0.22, 0.14, 0.3)
+theme_override_colors/font_outline_color = Color(0.98, 0.98, 0.93, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 8
+theme_override_constants/shadow_outline_size = 4
+theme_override_font_sizes/font_size = 58
+text = "TwoCats"
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="UI/MarginContainer/MainVBox/TitleBox" unique_id=495027816]
+texture_filter = 1
+layout_mode = 2
+theme_override_colors/font_color = Color(0.24, 0.52, 0.34, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 0.95)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 17
+text = "🌿 Aventura Cooperativa en el Bosque 🌿"
+horizontal_alignment = 1
+
+[node name="Girasol2" type="Sprite2D" parent="UI/MarginContainer/MainVBox/TitleBox" unique_id=1080024440]
+position = Vector2(100, 415)
+scale = Vector2(2.5, 1.65625)
+texture = ExtResource("11_u72up")
+
+[node name="Girasol3" type="Sprite2D" parent="UI/MarginContainer/MainVBox/TitleBox" unique_id=1265188122]
+position = Vector2(1002, 412)
+scale = Vector2(2.5, 1.65625)
+texture = ExtResource("11_u72up")
+
+[node name="Florrosada" type="Sprite2D" parent="UI/MarginContainer/MainVBox/TitleBox" unique_id=260313918]
+position = Vector2(922, 493)
+scale = Vector2(2.4375, 2.3461537)
+texture = ExtResource("12_tpt6j")
+
+[node name="Florrosada3" type="Sprite2D" parent="UI/MarginContainer/MainVBox/TitleBox" unique_id=1767584694]
+position = Vector2(208.00002, 494)
+scale = Vector2(2.4375, 2.3461537)
+texture = ExtResource("12_tpt6j")
+
+[node name="Florrosada2" type="Sprite2D" parent="UI/MarginContainer/MainVBox/TitleBox" unique_id=1298093418]
+position = Vector2(169, 471)
+scale = Vector2(2.4375, 2.3461537)
+texture = ExtResource("12_tpt6j")
+
+[node name="Spacer" type="Control" parent="UI/MarginContainer/MainVBox" unique_id=355570980]
+custom_minimum_size = Vector2(0, 125)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ActionBox" type="VBoxContainer" parent="UI/MarginContainer/MainVBox" unique_id=1858389631]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="NamesPanel" type="PanelContainer" parent="UI/MarginContainer/MainVBox/ActionBox" unique_id=1948271001]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_controls_card")
+
+[node name="NamesHBox" type="HBoxContainer" parent="UI/MarginContainer/MainVBox/ActionBox/NamesPanel" unique_id=1948271002]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="P1NameBox" type="HBoxContainer" parent="UI/MarginContainer/MainVBox/ActionBox/NamesPanel/NamesHBox" unique_id=1948271003]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="P1NameLabel" type="Label" parent="UI/MarginContainer/MainVBox/ActionBox/NamesPanel/NamesHBox/P1NameBox" unique_id=1948271004]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.42, 0.26, 1)
+theme_override_font_sizes/font_size = 14
+text = "🐱 Gato 1:"
+
+[node name="P1NameInput" type="LineEdit" parent="UI/MarginContainer/MainVBox/ActionBox/NamesPanel/NamesHBox/P1NameBox" unique_id=1948271005]
+custom_minimum_size = Vector2(140, 34)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_colors/font_placeholder_color = Color(0.45, 0.56, 0.47, 0.8)
+theme_override_colors/caret_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_name_input")
+theme_override_styles/focus = SubResource("StyleBoxFlat_name_input_focus")
+placeholder_text = "Gato 1"
+alignment = 1
+max_length = 14
+
+[node name="Separator" type="VSeparator" parent="UI/MarginContainer/MainVBox/ActionBox/NamesPanel/NamesHBox" unique_id=1948271006]
+layout_mode = 2
+
+[node name="P2NameBox" type="HBoxContainer" parent="UI/MarginContainer/MainVBox/ActionBox/NamesPanel/NamesHBox" unique_id=1948271007]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="P2NameLabel" type="Label" parent="UI/MarginContainer/MainVBox/ActionBox/NamesPanel/NamesHBox/P2NameBox" unique_id=1948271008]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.42, 0.12, 1)
+theme_override_font_sizes/font_size = 14
+text = "🐱 Gato 2:"
+
+[node name="P2NameInput" type="LineEdit" parent="UI/MarginContainer/MainVBox/ActionBox/NamesPanel/NamesHBox/P2NameBox" unique_id=1948271009]
+custom_minimum_size = Vector2(140, 34)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_colors/font_placeholder_color = Color(0.55, 0.52, 0.45, 0.8)
+theme_override_colors/caret_color = Color(0.14, 0.38, 0.22, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_name_input")
+theme_override_styles/focus = SubResource("StyleBoxFlat_name_input_focus")
+placeholder_text = "Gato 2"
+alignment = 1
+max_length = 14
+
+[node name="PlayButton" type="Button" parent="UI/MarginContainer/MainVBox/ActionBox" unique_id=1196747479]
+custom_minimum_size = Vector2(280, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.9, 0.98, 0.92, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.38, 0.22, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_focus")
+text = "▶  JUGAR"
+
+[node name="ControlsPanel" type="PanelContainer" parent="UI/MarginContainer/MainVBox/ActionBox" unique_id=219416863]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_controls_card")
+
+[node name="ControlsHBox" type="HBoxContainer" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel" unique_id=162490436]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="P1Info" type="HBoxContainer" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox" unique_id=476443178]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="P1Icon" type="Label" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox/P1Info" unique_id=1558476477]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "🐱"
+
+[node name="P1Text" type="Label" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox/P1Info" unique_id=74360973]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.42, 0.26, 1)
+theme_override_font_sizes/font_size = 14
+text = "Gato 1"
+
+[node name="Separator" type="VSeparator" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox" unique_id=587644105]
+layout_mode = 2
+
+[node name="P2Info" type="HBoxContainer" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox" unique_id=1083624963]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="P2Icon" type="Label" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox/P2Info" unique_id=2019875225]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "🐱"
+
+[node name="P2Text" type="Label" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox/P2Info" unique_id=1508148289]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.42, 0.12, 1)
+theme_override_font_sizes/font_size = 14
+text = "Gato 2"
+
+[node name="Florrosada" type="Sprite2D" parent="." unique_id=1850073044]
+position = Vector2(968.5, 591.75)
+scale = Vector2(2.4375, 2.3461537)
+texture = ExtResource("12_tpt6j")
+
+[node name="Florrosada2" type="Sprite2D" parent="." unique_id=666070572]
+position = Vector2(983, 614)
+scale = Vector2(2.4375, 2.3461537)
+texture = ExtResource("12_tpt6j")
+
+[node name="Florrosada3" type="Sprite2D" parent="." unique_id=737395451]
+position = Vector2(189, 617)
+scale = Vector2(2.4375, 2.3461537)
+texture = ExtResource("12_tpt6j")

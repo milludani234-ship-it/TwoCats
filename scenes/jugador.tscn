@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://mra8ie23lb8h"]
+
+[ext_resource type="Texture2D" uid="uid://dh1e0lrlxdyg1" path="res://recursos/Characters/Basic Charakter Spritesheet.png" id="1_16k11"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g87hm"]
+atlas = ExtResource("1_16k11")
+region = Rect2(0, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhlt4"]
+atlas = ExtResource("1_16k11")
+region = Rect2(48, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_28edd"]
+atlas = ExtResource("1_16k11")
+region = Rect2(96, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k64kw"]
+atlas = ExtResource("1_16k11")
+region = Rect2(144, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_omvyu"]
+atlas = ExtResource("1_16k11")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8o684"]
+atlas = ExtResource("1_16k11")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v0r1g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g87hm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lhlt4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_28edd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k64kw")
+}],
+"loop": 1,
+"name": &"caminar",
+"speed": 7.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_omvyu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8o684")
+}],
+"loop": 1,
+"name": &"reposo",
+"speed": 3.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_v0r1g"]
+radius = 6.0827627
+
+[node name="jugador" type="CharacterBody2D" unique_id=1123233009]
+collision_layer = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1794844486]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_v0r1g")
+animation = &"new_animation"
+autoplay = "reposo"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1352044825]
+position = Vector2(0, -7)
+shape = SubResource("CircleShape2D_v0r1g")

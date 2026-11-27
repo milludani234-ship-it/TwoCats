@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://dgobiyavdkvjc"]
+
+[ext_resource type="Script" uid="uid://dnytbikollg08" path="res://script/vaca.gd" id="1_vaca_script"]
+[ext_resource type="Texture2D" uid="uid://dw8qmqstffsiv" path="res://recursos/Characters/Free Cow Sprites.png" id="2_cow_tex"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_walk_0"]
+atlas = ExtResource("2_cow_tex")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_walk_1"]
+atlas = ExtResource("2_cow_tex")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_idle_0"]
+atlas = ExtResource("2_cow_tex")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_idle_1"]
+atlas = ExtResource("2_cow_tex")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_idle_2"]
+atlas = ExtResource("2_cow_tex")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cow"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_walk_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_walk_1")
+}],
+"loop": 1,
+"name": &"caminar",
+"speed": 3.5
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_2")
+}],
+"loop": 1,
+"name": &"reposo",
+"speed": 2.5
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(22, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hitbox"]
+size = Vector2(24, 16)
+
+[node name="vaca" type="CharacterBody2D" unique_id=1516308442]
+collision_layer = 4
+script = ExtResource("1_vaca_script")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=494220329]
+position = Vector2(0, -16)
+sprite_frames = SubResource("SpriteFrames_cow")
+animation = &"caminar"
+autoplay = "caminar"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1251352414]
+position = Vector2(0, -9)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1967687450]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=452214362]
+position = Vector2(0, -11)
+shape = SubResource("RectangleShape2D_hitbox")
+
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]

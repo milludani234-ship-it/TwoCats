@@ -1,0 +1,23 @@
+================================================================================
+INFORMACIÓN DE LA PISTA DE MÚSICA Y LICENCIA
+================================================================================
+
+Título de la Pista: Stage 1 (Chiptune Adventures)
+Archivo: musica_aventura.ogg
+Compositor / Autor: Juhani Junkala (SubspaceAudio)
+Sitio web oficial: https://juhanijunkala.com/
+Portafolio de audio: https://www.youtube.com/watch?v=tvY0FD_rCIo
+Contacto: juhani.junkala@musician.org
+Fuente: OpenGameArt.org (https://opengameart.org/content/4-chiptunes-adventure)
+
+Licencia: Creative Commons CC0 1.0 Universal (Public Domain Dedication)
+- Uso permitido: Comercial y no comercial, proyectos educativos y académicos.
+- Modificación, distribución e integración en videojuegos totalmente permitidas.
+- Sin restricciones de derechos de autor ni cobros por regalías.
+
+Descripción musical:
+Melodía chiptune retro / 8-bit alegre, enérgica y aventurera, diseñada específicamente
+para videojuegos de plataformas pixel art, con instrumentación de sintetizadores
+clásicos, bajo dinámico y percusión rítmica ideal para saltos y exploración.
+Configurada en bucle sin fin (seamless loop) para acompañar la progresión de los niveles.
+================================================================================

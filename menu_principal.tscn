@@ -1,0 +1,480 @@
+[gd_scene format=3 uid="uid://cmssg7136mj5y"]
+
+[ext_resource type="Script" path="res://script/menu_principal.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://bjr0ugjbjsg3n" path="res://recursos/Objects/FONDOOO.png" id="2_cielo"]
+[ext_resource type="Texture2D" uid="uid://b82r1j7beiivv" path="res://recursos/Objects/nubes_pixel.png" id="3_nubes"]
+[ext_resource type="Texture2D" uid="uid://b118svlfsge07" path="res://recursos/Tilesets/Grass.png" id="4_grass"]
+[ext_resource type="Texture2D" uid="uid://2muherhjr1o1" path="res://recursos/Objects/Basic Grass Biom things 1.png" id="5_forest"]
+[ext_resource type="Texture2D" uid="uid://dh1e0lrlxdyg1" path="res://recursos/Characters/Basic Charakter Spritesheet.png" id="6_cats"]
+[ext_resource type="Texture2D" uid="uid://cbj3rp268kj8e" path="res://recursos/Objects/Simple_Milk_and_grass_item.png" id="7_milk"]
+[ext_resource type="Texture2D" uid="uid://dggblio2kjmsr" path="res://recursos/Tilesets/Fences.png" id="8_fences"]
+[ext_resource type="Texture2D" uid="uid://b46y2lepqtilh" path="res://recursos/Objects/Basic Plants.png" id="9_plants"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_omvyu"]
+atlas = ExtResource("6_cats")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8o684"]
+atlas = ExtResource("6_cats")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cats"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_omvyu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8o684")
+}],
+"loop": 1,
+"name": &"reposo",
+"speed": 3.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_normal"]
+content_margin_left = 32.0
+content_margin_top = 12.0
+content_margin_right = 32.0
+content_margin_bottom = 14.0
+bg_color = Color(0.28, 0.68, 0.48, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 6
+border_color = Color(0.85, 0.96, 0.88, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0.12, 0.28, 0.18, 0.35)
+shadow_size = 6
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_hover"]
+content_margin_left = 32.0
+content_margin_top = 12.0
+content_margin_right = 32.0
+content_margin_bottom = 14.0
+bg_color = Color(0.38, 0.78, 0.58, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 6
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0.14, 0.32, 0.2, 0.45)
+shadow_size = 8
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_pressed"]
+content_margin_left = 32.0
+content_margin_top = 15.0
+content_margin_right = 32.0
+content_margin_bottom = 11.0
+bg_color = Color(0.22, 0.55, 0.38, 1)
+border_width_left = 3
+border_width_top = 5
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.7, 0.88, 0.74, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_size = 2
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_focus"]
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.92, 0.55, 0.9)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_controls_card"]
+content_margin_left = 24.0
+content_margin_top = 10.0
+content_margin_right = 24.0
+content_margin_bottom = 10.0
+bg_color = Color(0.98, 0.97, 0.92, 0.95)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.28, 0.54, 0.36, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0.15, 0.3, 0.2, 0.22)
+shadow_size = 6
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_audio_btn"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.98, 0.97, 0.92, 0.92)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.28, 0.54, 0.36, 0.8)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="MenuPrincipal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CieloBase" type="TextureRect" parent="Background"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_cielo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="NubesRect" type="TextureRect" parent="Background"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 30.0
+offset_bottom = 230.0
+grow_horizontal = 2
+mouse_filter = 2
+texture = ExtResource("3_nubes")
+stretch_mode = 1
+
+[node name="ForestScenery" type="Control" parent="Background"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="GroundStrip" type="TextureRect" parent="Background/ForestScenery"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -140.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+texture = ExtResource("4_grass")
+stretch_mode = 1
+
+[node name="TreeLeft1" type="Sprite2D" parent="Background/ForestScenery"]
+texture_filter = 1
+position = Vector2(80, -180)
+scale = Vector2(5, 5)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 32)
+
+[node name="TreeLeft2" type="Sprite2D" parent="Background/ForestScenery"]
+texture_filter = 1
+position = Vector2(180, -160)
+scale = Vector2(4.2, 4.2)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 32)
+
+[node name="BushLeft" type="Sprite2D" parent="Background/ForestScenery"]
+texture_filter = 1
+position = Vector2(130, -70)
+scale = Vector2(3.5, 3.5)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(128, 16, 16, 16)
+
+[node name="FenceLeft" type="Sprite2D" parent="Background/ForestScenery"]
+texture_filter = 1
+position = Vector2(250, -75)
+scale = Vector2(3, 3)
+texture = ExtResource("8_fences")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 16)
+
+[node name="FlowerLeft" type="Sprite2D" parent="Background/ForestScenery"]
+texture_filter = 1
+position = Vector2(320, -65)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("9_plants")
+region_enabled = true
+region_rect = Rect2(16, 0, 16, 16)
+
+[node name="TreeRight1" type="Sprite2D" parent="Background/ForestScenery"]
+texture_filter = 1
+position = Vector2(1070, -180)
+scale = Vector2(5, 5)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 32)
+
+[node name="TreeRight2" type="Sprite2D" parent="Background/ForestScenery"]
+texture_filter = 1
+position = Vector2(970, -160)
+scale = Vector2(4.2, 4.2)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 32)
+
+[node name="BushRight" type="Sprite2D" parent="Background/ForestScenery"]
+texture_filter = 1
+position = Vector2(1020, -70)
+scale = Vector2(3.5, 3.5)
+texture = ExtResource("5_forest")
+region_enabled = true
+region_rect = Rect2(128, 16, 16, 16)
+
+[node name="FenceRight" type="Sprite2D" parent="Background/ForestScenery"]
+texture_filter = 1
+position = Vector2(900, -75)
+scale = Vector2(3, 3)
+texture = ExtResource("8_fences")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 16)
+
+[node name="FlowerRight" type="Sprite2D" parent="Background/ForestScenery"]
+texture_filter = 1
+position = Vector2(830, -65)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("9_plants")
+region_enabled = true
+region_rect = Rect2(32, 0, 16, 16)
+
+[node name="CenterStage" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_top = -25.0
+offset_bottom = -25.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CatsContainer" type="Node2D" parent="CenterStage"]
+
+[node name="Gato1" type="AnimatedSprite2D" parent="CenterStage/CatsContainer"]
+texture_filter = 1
+position = Vector2(-56, 0)
+scale = Vector2(3.6, 3.6)
+sprite_frames = SubResource("SpriteFrames_cats")
+animation = &"reposo"
+autoplay = "reposo"
+
+[node name="Gato2" type="AnimatedSprite2D" parent="CenterStage/CatsContainer"]
+modulate = Color(1, 0.72, 0.45, 1)
+texture_filter = 1
+position = Vector2(56, 0)
+scale = Vector2(3.6, 3.6)
+sprite_frames = SubResource("SpriteFrames_cats")
+animation = &"reposo"
+autoplay = "reposo"
+
+[node name="MilkCenter" type="Sprite2D" parent="CenterStage/CatsContainer"]
+texture_filter = 1
+position = Vector2(0, 12)
+scale = Vector2(2.2, 2.2)
+texture = ExtResource("7_milk")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="UI" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UI"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 22
+
+[node name="TopBar" type="HBoxContainer" parent="UI/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+mouse_filter = 2
+
+[node name="FullscreenHint" type="Label" parent="UI/MarginContainer/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 2
+theme_override_colors/font_color = Color(0.2, 0.45, 0.3, 0.85)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 0.9)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 13
+text = "🖥️ [F11] Pantalla Completa"
+
+[node name="AudioButton" type="Button" parent="UI/MarginContainer/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 8
+focus_mode = 1
+theme_override_colors/font_color = Color(0.16, 0.42, 0.24, 1)
+theme_override_colors/font_hover_color = Color(0.1, 0.35, 0.18, 1)
+theme_override_colors/font_pressed_color = Color(0.12, 0.3, 0.16, 1)
+theme_override_colors/font_outline_color = Color(0.88, 0.96, 0.9, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_audio_btn")
+text = "🎵 Música: ON"
+
+[node name="MainVBox" type="VBoxContainer" parent="UI/MarginContainer"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="TitleBox" type="VBoxContainer" parent="UI/MarginContainer/MainVBox"]
+layout_mode = 2
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="TitleLabel" type="Label" parent="UI/MarginContainer/MainVBox/TitleBox"]
+texture_filter = 1
+layout_mode = 2
+theme_override_colors/font_color = Color(0.15, 0.44, 0.28, 1)
+theme_override_colors/font_shadow_color = Color(0.08, 0.22, 0.14, 0.3)
+theme_override_colors/font_outline_color = Color(0.98, 0.98, 0.93, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 8
+theme_override_constants/shadow_outline_size = 4
+theme_override_font_sizes/font_size = 58
+text = "TwoCats"
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="UI/MarginContainer/MainVBox/TitleBox"]
+texture_filter = 1
+layout_mode = 2
+theme_override_colors/font_color = Color(0.24, 0.52, 0.34, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 0.95)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 17
+text = "🌿 Aventura Cooperativa en el Bosque 🌿"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="UI/MarginContainer/MainVBox"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ActionBox" type="VBoxContainer" parent="UI/MarginContainer/MainVBox"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="PlayButton" type="Button" parent="UI/MarginContainer/MainVBox/ActionBox"]
+custom_minimum_size = Vector2(280, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+focus_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.9, 0.98, 0.92, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.38, 0.22, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_focus")
+text = "▶  JUGAR"
+
+[node name="ControlsPanel" type="PanelContainer" parent="UI/MarginContainer/MainVBox/ActionBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_controls_card")
+
+[node name="ControlsHBox" type="HBoxContainer" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="P1Info" type="HBoxContainer" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="P1Icon" type="Label" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox/P1Info"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "🐱"
+
+[node name="P1Text" type="Label" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox/P1Info"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.42, 0.26, 1)
+theme_override_font_sizes/font_size = 14
+text = "Gato 1: WASD"
+
+[node name="Separator" type="VSeparator" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox"]
+layout_mode = 2
+
+[node name="P2Info" type="HBoxContainer" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="P2Icon" type="Label" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox/P2Info"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "🐱"
+
+[node name="P2Text" type="Label" parent="UI/MarginContainer/MainVBox/ActionBox/ControlsPanel/ControlsHBox/P2Info"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.42, 0.12, 1)
+theme_override_font_sizes/font_size = 14
+text = "Gato 2: Flechas del Teclado"
